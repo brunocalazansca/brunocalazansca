@@ -34,6 +34,7 @@
 
 #### - Certificações
 
-<img width="80" height="80" alt="aws-certified-cloud-practitioner" src="https://github.com/user-attachments/assets/bd1604d1-a1df-40ef-9a05-b7f5240a0351" />
+[<img width="80" height="80" alt="aws-certified-cloud-practitioner" src="https://github.com/user-attachments/assets/bd1604d1-a1df-40ef-9a05-b7f5240a0351" />](https://www.credly.com/badges/f1457b95-df8c-4287-9f31-31717a74c754)
+
 
 
